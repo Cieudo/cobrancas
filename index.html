@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cobranças</title>
+  <meta name="theme-color" content="#0b6b5f">
+  <meta name="description" content="Cadastre clientes, crie cobranças e envie pelo WhatsApp com Pix copia e cola.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Cobranças">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="topo" hidden>
+    <div class="in">
+      <a class="marca" href="#/"><span aria-hidden="true">💬</span> <span id="nome-empresa">Cobranças</span></a>
+      <nav class="nav-topo">
+        <a href="#/" data-aba="cobrancas">Cobranças</a>
+        <a href="#/clientes" data-aba="clientes">Clientes</a>
+        <a href="#/config" data-aba="config">Configurações</a>
+      </nav>
+      <button id="sair" class="btn sec peq" type="button">Sair</button>
+    </div>
+  </header>
+
+  <main id="app" aria-live="polite">
+    <p class="carregando">Carregando…</p>
+  </main>
+
+  <nav id="nav-baixo" class="nav-baixo" hidden>
+    <a href="#/" data-aba="cobrancas"><span aria-hidden="true">🧾</span>Cobranças</a>
+    <a href="#/nova-cobranca" data-aba="nova" class="mais"><span aria-hidden="true">＋</span>Nova</a>
+    <a href="#/clientes" data-aba="clientes"><span aria-hidden="true">👥</span>Clientes</a>
+    <a href="#/config" data-aba="config"><span aria-hidden="true">⚙️</span>Ajustes</a>
+  </nav>
+
+  <div id="aviso" class="aviso" role="status" hidden></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

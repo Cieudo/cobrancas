@@ -1,0 +1,8 @@
+{
+  "name": "cobranca-whatsapp-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/pix.test.js"
+  }
+}
